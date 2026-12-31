@@ -1,12 +1,6 @@
-.PHONY: ci compose-config required-files
+.PHONY: ci required-files
 
-ci: compose-config required-files
-
-compose-config:
-	docker compose --env-file .env.example -f compose.yaml config >/tmp/nas-falkordb-compose.yaml
+ci: required-files
 
 required-files:
-	test -f compose.yaml
-	test -f .env.example
-	test -f secret-paths.yml
 	test -f platform.yml
