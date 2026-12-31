@@ -2,7 +2,7 @@ project: nas-falkordb
 prefix: nas-falkordb
 stack:
   - vendor
-truenas: true
+truenas: false
 truenas_images: false
 truenas_compose_path: compose.yaml
 truenas_compose_check_paths:
